@@ -203,7 +203,7 @@ To use a 2716 EPROM in the Heathkit ET-3400, we need to create a pinout adapter.
 
 === What you will need
 Perfboard:: A small piece of prototyping board to hold the components.
-Wire:: A thin gauge of wire (e.g., 22 AWG solid-core wire) for the connections.
+Wire:: A thin gauge of wire (e.g., 28 AWG solid-core wire wrap wire) for the connections.
 Sockets:: A 24-pin socket, or 2 12-pin female machined headers (for the new 2716 EPROM).
 Pin Header:: 2 12-pin male pin headers for the socket on the ET-3400 board. (See Note below for fit and size recommendations)
 IC:: A 74LS04 hex inverter chip.
